@@ -1,0 +1,12 @@
+/* Native app adjustments: the interface fills the real window */
+body.native{padding:0;background:var(--window-bg)}
+body.native .window{width:100vw;height:100vh;min-height:0;border-radius:0;box-shadow:none}
+body.native .caption,body.native #lock .hint{display:none}
+body.native #lockmenu .mi[onclick^="toast"],body.native #lockmenu hr:last-of-type{display:none}
+body.native .headerbar{-webkit-user-select:none;user-select:none;cursor:default}
+body.wide .page,body.wide .coverbar .inner{max-width:none}
+#lock form.pwrow+form.pwrow{margin-top:8px}
+#keysdlg .dialog{width:440px}
+#keysdlg kbd{font:600 12px/1 "Source Code Pro",monospace;padding:4px 7px;border-radius:5px;background:var(--entry-bg);white-space:nowrap}
+#pwdlg .dialog{width:400px}
+#pwdlg .errmsg{min-height:18px}
